@@ -4,7 +4,7 @@ In this ICP, we implement two algorithms, merge sort & depth first search in Apa
 ### Input
 Merge Sort
 * I have 3 functions in my program : main, mergeSort, merge
-* main sets all the properties and calls mergeSort function with a list that will sorted.
+* main sets all the properties and calls mergeSort function with a list that will be sorted.
 * MergeSort function receives 1 list and returns a list. I used pattern matching here. If the list is Nil it returns the list. If the list has only 1 element, it also returns the list. Other cases, it splits the list into half creating a tuple of two lists l1 & l2. It recursively keep splitting the lists until there is only one element left. 
 * Merge function takes two lists l1 & l2 and returns a list. I again used pattern matching here. If l1 is Nil, then its just l2 as merging with empty l1 will produce just l2 and vice versa. Other cases, I take first element of l1 and l2 and compare with each other. If h1 (first element of l1) is greater than h2(first element of l2) then I create a new list having h1 as the 1st element and doing the same thing recursively with rest of l1(t1) and l2 and vice versa. Thus it produces a new sorted list. 
 ![](https://github.com/paul-gmz/BDP-ICP9/blob/master/Documentation/6.PNG)
