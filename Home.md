@@ -21,7 +21,7 @@ Depth First Search
 * Output of depth first search
 ![](https://github.com/paul-gmz/BDP-ICP9/blob/master/Documentation/4.PNG)
 ## Limitation/Issues
+I haven't encountered any issues in this ICP. I have enjoyed learning functional programming language Scala. 
 ## References
 * https://medium.com/basecs/deep-dive-through-a-graph-dfs-traversal-8177df5d0f13
 * https://codereview.stackexchange.com/questions/29699/bfs-and-dfs-in-scala
-* https://dzone.com/articles/how-could-scala-do-merge-sort
