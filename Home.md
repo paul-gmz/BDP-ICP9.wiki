@@ -1,6 +1,6 @@
 # ICP 9 (Apache SparkII)
 ## Introduction
-In this ICP, we implement two algorithms, merge sort & depth first search in Apache Spark utilizing Scala programming language. Merge sort is a "divide and conquer" sorting algorithm. It keeps dividing the list into halves until there are only one element left and then merge with list beside it in a sorted manner. Depth first search graph traversal is a way to know if there is any path between two nodes.
+In this ICP, we implement two algorithms, merge sort & depth first search in Apache Spark utilizing Scala programming language. Merge sort is a "divide and conquer" sorting algorithm. It keeps dividing the list into halves until there are only one element left and then merge with the list beside it in a sorted manner. Depth first search graph traversal is a way to know if there is any path between two nodes.
 ### Input
 Merge Sort
 * I have 3 functions in my program : main, mergeSort, merge
